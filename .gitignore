@@ -1,0 +1,55 @@
+# ==============================================================================
+# .gitignore — CNN_Pokemon (PyTorch · Google Colab · Marimo)
+# Configurado para evitar archivos >100 MB en GitHub, datasets y temporales
+# ==============================================================================
+
+# Entornos virtuales de Python
+.venv/
+.venv-win/
+venv/
+env/
+ENV/
+
+# Cachés de Python, Jupyter y Marimo
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+__marimo__/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Datasets masivos y archivos comprimidos (>100 MB — se descargan vía KaggleHub)
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+data/*
+!data/.gitkeep
+
+# Pesos entrenados pesados (pokemon_convnext_tiny_best.pth = 112.8 MB > límite 100 MB GitHub)
+# Recomendación: publicar checkpoints .pth en GitHub Releases o Google Drive
+*.pth
+*.pt
+*.keras
+*.h5
+*.onnx
+*.ckpt
+models/*
+!models/.gitkeep
+
+# Artefactos intermedios de compilación de reportes y logs
+docs/report_styled.html
+report_styled.html
+*.log
+*.tmp
