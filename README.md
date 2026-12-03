@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Clasificación Pokémon: CNN & Transfer Learning en PyTorch" width="100%" />
+</p>
+
 # Clasificación de Pokémon (Gen 1) con CNN en PyTorch
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
