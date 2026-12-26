@@ -1,0 +1,195 @@
+{
+  "main": {
+    "id": "2039e6d7273a6157",
+    "type": "split",
+    "children": [
+      {
+        "id": "7bd859149674e101",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b5c5330044c28c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:G:/Mi unidad/03_Desarrollo_y_Proyectos/Proyectos_y_Desarrollo_Previo/Proyectos/mammogram-abnormality-classifier/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b617d421c7ca6bd3",
+    "type": "split",
+    "children": [
+      {
+        "id": "cbb36cae6403f4ca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "523472c98eba8dd3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "84997710fc1941f0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5623eeb5dc3c56f3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "51a5d1173697f775",
+    "type": "split",
+    "children": [
+      {
+        "id": "76ae643697126284",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "39b1612ba92db05c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "443480fda467e334",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "cd3fc00f3db2d782",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e7ce545d6e543961",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "f7bc54ef336c3d8d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "0b5c5330044c28c6",
+  "lastOpenFiles": [
+    "file:G:/Mi unidad/03_Desarrollo_y_Proyectos/Proyectos_y_Desarrollo_Previo/Proyectos/mammogram-abnormality-classifier/README.md",
+    "file:G:/Mi unidad/03_Desarrollo_y_Proyectos/Proyectos_y_Desarrollo_Previo/Proyectos/mammogram-abnormality-classifier/DOCUMENTACION_TECNICA.md",
+    "file:G:/Mi unidad/03_Desarrollo_y_Proyectos/Proyectos_y_Desarrollo_Previo/Proyectos/Desarrollo de Chatbots/README.md",
+    "README.md"
+  ]
+}
