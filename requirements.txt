@@ -4,10 +4,14 @@ torchvision>=0.17.0
 
 # Ciencia de datos, evaluación y visualización
 numpy>=1.24.0
+pandas>=2.0.0
 pillow>=10.0.0
 matplotlib>=3.8.0
 scikit-learn>=1.4.0
 tqdm>=4.66.0
+
+# Interfaz web interactiva
+streamlit>=1.35.0
 
 # Adquisición y partición del dataset (Zero-Leakage)
 kagglehub>=0.3.0

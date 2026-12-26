@@ -170,7 +170,17 @@ python src/train_experiments.py --model tinyvgg --epochs 20
 python scripts/generate_report_visuals.py
 ```
 
-### 5. Opción D — Ejecutar como cuaderno reactivo en Marimo
+### 5. Opción D — Interfaz Web Interactiva en Streamlit
+
+Con los checkpoints en `models/` (`pokemon_mobilenet_v2_best.pth` y `pokemon_convnext_tiny_best.pth`):
+
+```bash
+streamlit run app.py
+```
+
+Permite subir imágenes (`PNG`, `JPG`, `JPEG`, `WEBP`), alternar entre **Ensamble 50/50**, **Ensamble 60/40**, **MobileNetV2** y **ConvNeXtTiny** (con soporte opcional para **TTA sin espejo**), y visualizar las predicciones **Top-K** con barras de confianza y voto individual por arquitectura.
+
+### 6. Opción E — Ejecutar como cuaderno reactivo en Marimo
 
 ```bash
 pip install marimo
