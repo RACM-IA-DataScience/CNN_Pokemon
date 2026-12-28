@@ -4,24 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "7bd859149674e101",
+        "id": "fa72cf2f81d2f59f",
         "type": "tabs",
         "children": [
           {
-            "id": "0b5c5330044c28c6",
+            "id": "0ecd0958f02727bb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:G:/Mi unidad/03_Desarrollo_y_Proyectos/Proyectos_y_Desarrollo_Previo/Proyectos/mammogram-abnormality-classifier/README.md",
+                "file": "file:C:/Users/rober/Desktop/cotizadora-app/README.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "4c460d1910ed28c1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/rober/Desktop/CubiPrecio/README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "README"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -83,7 +104,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "51a5d1173697f775",
@@ -185,8 +207,10 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "0b5c5330044c28c6",
+  "active": "4c460d1910ed28c1",
   "lastOpenFiles": [
+    "file:C:/Users/rober/Desktop/cotizadora-app/README.md",
+    "file:C:/Users/rober/Desktop/cubicacion-de-pozos/README.md",
     "file:G:/Mi unidad/03_Desarrollo_y_Proyectos/Proyectos_y_Desarrollo_Previo/Proyectos/mammogram-abnormality-classifier/README.md",
     "file:G:/Mi unidad/03_Desarrollo_y_Proyectos/Proyectos_y_Desarrollo_Previo/Proyectos/mammogram-abnormality-classifier/DOCUMENTACION_TECNICA.md",
     "file:G:/Mi unidad/03_Desarrollo_y_Proyectos/Proyectos_y_Desarrollo_Previo/Proyectos/Desarrollo de Chatbots/README.md",
